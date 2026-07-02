@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "cy:open": "npx cypress open",
+    "make-files": "node scripts/create_files.js"
+  },
+  "devDependencies": {
+    "cypress": "^15.18.0",
+    "typescript": "^6.0.3"
+  }
+}
